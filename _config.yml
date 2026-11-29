@@ -14,7 +14,7 @@ baseurl: ""
 username: Adrian Mache
 # typing_text: This will be typed before 'scroll down for more'.
 # > set this to your job title, e.g. Fullstack Developer
-typing_text: Computer Scientist | CyberSecurity enthusiast.
+typing_text: Computer Scientist | Cybersecurity enthusiast
 # email: Your E-Mail address for the email button.
 email: andi.mache.m@gmail.com
 # For every social button you want to display, set your username or userid
@@ -34,7 +34,7 @@ show_aboutme_card: true
 # about_me_title: The will be displayed as the title in the About Me section
 about_me_title: About Me
 # about_me_description: This will be displayed under the title.
-about_me_description: Hi, I’m Adrian, a tech enthusiast passionate about all things computers. I’ve always been fascinated by how technology works and how it shapes our world. I started this blog to share my knowledge and insights with others, whether you’re a seasoned techie or just starting to explore the digital landscape. I believe that technology should be accessible and understandable to everyone, and I strive to make complex topics easy to grasp.
+about_me_description: I’m Adrian, a computer scientist fascinated by low-level systems, security, and software that makes a real-world impact. I enjoy turning complex technical ideas into practical, understandable solutions—from building in Rust and C++ to exploring networks and cybersecurity. This space is where I share my work, experiments, and learning along the way.
 
 # SKILLS SECTION
 # show_skills_card:
@@ -53,7 +53,7 @@ show_timeline_card: true
 timeline_title: Education & Experience
 # cv_download_link: The link where you host your cv.
 # > e.g. you share your cv on your dropbox, then add the dropbox link here
-cv_download_link: https://example.com/
+cv_download_link: https://www.linkedin.com/in/adrian-mache
 
 # PROJECTS SECTION
 # show_projects_card:
